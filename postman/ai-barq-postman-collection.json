@@ -1,0 +1,19 @@
+{
+  "info": { "name": "ai-barq" },
+  "item": [
+    {
+      "name": "Admin Usage Summary",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/api/usage/admin" }
+      }
+    },
+    {
+      "name": "Tenant Usage",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/api/usage/tenant?tenant_id=acme" }
+      }
+    }
+  ]
+}

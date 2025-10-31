@@ -1,0 +1,8 @@
+{
+  "dashboard": "ai-barq",
+  "panels": [
+    { "title": "Tokens per Tenant", "type": "graph" },
+    { "title": "Latency (p95)", "type": "graph" },
+    { "title": "Error Rate", "type": "stat" }
+  ]
+}
